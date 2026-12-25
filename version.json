@@ -1,9 +1,11 @@
 {
-  "version": "1.0.3",
-  "download_url": "https://github.com/unoyeaGO/KODA-Updates/releases/download/v1.0.3/KODA-Setup.msi",
+  "version": "1.0.5",
+  "download_url": "https://github.com/unoyeaGO/KODA-Updates/releases/download/v1.0.5/KODA-Setup-1.0.5.msi",
   "changelog": [
-    "Improved launcher interface",
-    "Fixed corrupted menu icons",
-    "Updated KODA to 1.0.3"
+    "Improved launcher animations",
+    "Updated application interface",
+    "Updated application icon",
+    "Stability improvements",
+    "Updated KODA to 1.0.5"
   ]
 }
